@@ -62,7 +62,7 @@ import Wordeditlatex from './word/edit-latex.vue';
 import Worddocumentsettings from './word/document-settings.vue'; 
 import Wordformfillingandprotection from './word/form-filling-and-protection.vue'; 
 import Wordhtmltoword from './word/html-to-word.vue'; 
-export default [{path: '/', redirect: '/tailwind3/pdf/default.html'},{ path: '/:theme/excel/create.html', component: Excelcreate, meta: {"eCompName":"Excel","eSampleName":"Create","eCategoryName":"GETTING STARTED"} }
+export default [{path: '/', redirect: '/tailwind3/excel/create.html'},{ path: '/:theme/excel/create.html', component: Excelcreate, meta: {"eCompName":"Excel","eSampleName":"Create","eCategoryName":"GETTING STARTED"} }
 ,{ path: '/:theme/excel/attendance-tracker.html', component: Excelattendancetracker, meta: {"eCompName":"Excel","eSampleName":"Attendance Tracker","eCategoryName":"Product Showcase"} }
 ,{ path: '/:theme/excel/expense-report.html', component: Excelexpensereport, meta: {"eCompName":"Excel","eSampleName":"Expense Report","eCategoryName":"Product Showcase"} }
 ,{ path: '/:theme/excel/yearly-sales.html', component: Excelyearlysales, meta: {"eCompName":"Excel","eSampleName":"Yearly Sales","eCategoryName":"Product Showcase"} }
